@@ -1,6 +1,8 @@
 
 # Helm Guide
 
+**Read online:** [adam-bouafia.github.io/Helm-Guide](https://adam-bouafia.github.io/Helm-Guide/)
+
 A detailed resource on using [Helm](https://helm.sh), the Kubernetes package manager. This guide covers installation, chart architecture, templating, lifecycle management, and advanced topics like packaging, signing, and uploading charts. Ideal for developers and DevOps engineers looking to streamline Kubernetes deployments.
 
 ## Contents
